@@ -1,7 +1,7 @@
 public class Doctor extends Person{
 private String field;
-    public Doctor(int id, String name, int age) {
-        super(id, name, age);
+    public Doctor(int id, String name, int age, String field,String gender) {
+        super(id, name, age,gender);
         this.field = field;
 
 }
@@ -15,8 +15,11 @@ private String field;
     }
 
     @Override
-public void displayinfo(){
-       System.out.println("Doctor: " +name);
-       System.out.println("Field: " + field);
+public void DisplayInfo(){
+        System.out.println(" Id: " + getId());
+        System.out.println("Name: " +getName());
+        System.out.println("Age: " +getAge());
+        System.out.println("Gender: "+getGender());
+        System.out.println("Field: " + getField());
     }
 }

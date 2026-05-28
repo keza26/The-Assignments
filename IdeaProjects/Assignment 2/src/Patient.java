@@ -2,10 +2,9 @@ class Patient extends Person {
     private String disease;
 
 
-    public Patient(int id, String name, int age) {
-        super(id, name, age);
+    public Patient(int id, String name, int age, String disease,String gender) {
+        super(id, name, age, gender);
         this.disease = disease;
-
 
     }
 
@@ -18,10 +17,13 @@ class Patient extends Person {
     }
 
     @Override
-    public void displayinfo() {
-        System.out.println("Patient id: " + id);
-        System.out.println("Name: " + name);
-        System.out.println("Disease: " + disease);
+    public void DisplayInfo() {
+        System.out.println(" Id: " + getId());
+        System.out.println("Name: " +getName());
+        System.out.println("Age: " +getAge());
+        System.out.println("Gender: "+getGender());
+        System.out.println("Disease: " +getDisease());
     }
+
 }
 

@@ -46,6 +46,14 @@
          this.date = date;
      }
 
+
+     public void DisplayInfo(){
+         System.out.println("AppointmentId: " +getAppointmentId());
+         System.out.println("Patient: " +getPatient());
+         System.out.println("Doctor: " +getDoctor());
+         System.out.println("Date: "+getDate());
+     }
+
  }
 
 
